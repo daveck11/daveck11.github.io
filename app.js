@@ -6,7 +6,7 @@
   const EMAIL = 'dcnkpa@gmail.com';
   const LINKEDIN = 'https://www.linkedin.com/in/david-nkpa-578712290';
   const GITHUB = 'https://github.com/daveck11';
-  const CV_PDF = 'assets/docs/David_Nkpa_CV.pdf';
+  const CV_PDF = 'assets/docs/David_Nkpa_CV.pdf?v=20261201';
 
   /* ------------------------------------------------------------------ */
   /* Content                                                              */
@@ -123,8 +123,6 @@
   ];
 
   const ROLES = [
-    { logo: 'rolls-royce.png', mono: 'RR', color: '#1f2a44', title: 'Finance Analyst', co: 'Rolls-Royce', place: 'London', when: 'Apr 2026 – Jun 2026',
-      text: 'Pulled a messy 12-month cost dataset (six months of actuals, six of forecasts) into something management could actually read. Built the Excel model behind it, then boiled the whole thing down to a 5-slide exec deck with three clear recommendations.' },
     { logo: 'boom.png', mono: 'B', color: '#111318', title: 'Software Engineering Intern', co: 'Boom Technologies · Fintech', place: 'London', when: 'Sep 2025 – Oct 2025',
       text: "Shipped 10+ admin analytics features into a React back-office system so the team could see what was going on and make faster calls. Also wrote a CEO-ready report on which LLMs to use and how to think about sustainable data-centre setups, written for people who aren't technical." },
     { mono: '181', color: '#3b4252', title: 'Research Intern', co: '181st Street Communications', place: 'London (remote)', when: 'Jun 2025 – Jul 2025',
@@ -248,7 +246,7 @@
       <section class="wrap hero">
         <div class="hero-lines">
           <h1 class="big">David <span>studied</span> Computer Science <span>@</span> Leicester</h1>
-          <p class="sub">Graduated with <b>First-Class Honours</b>, 2026.<br>Previously with <b>Rolls-Royce</b> and <b>Boom Technologies</b>.<br>Now looking for a new-grad role where I actually get to build.</p>
+          <p class="sub">Graduated with <b>First-Class Honours</b>, 2026.<br>Previously with <b>Boom Technologies</b>.<br>Now looking for a new-grad role where I actually get to build.</p>
           <div class="hero-cta"><a class="btn-dark" href="#projects">See my work</a><a class="btn-light" href="#resume">Resume</a></div>
         </div>
         <div class="photo-pile" id="pile">
@@ -307,7 +305,7 @@
           <h1><span class="g">I'm a CompSci</span> Graduate, Builder, <span class="g">and</span> Analyst <span class="g">based in</span> London.</h1>
           <div class="intro-copy">
             <p>I like building things I wish already existed, usually somewhere between <b>AI, finance and data</b>. Sometimes that's a hackathon agent that manages liquidity on its own. Sometimes it's a tool that tells you which AI-written fix to trust.</p>
-            <p>I've also sat on the business side. With Rolls-Royce I turned a messy year of cost data into a 5-slide deck management could act on, and at Boom I shipped analytics features and wrote the LLM report for the CEO. So I care a lot about whether the person on the other end can actually read what I build.</p>
+            <p>At Boom I shipped analytics features and wrote the LLM report for the CEO. So I care a lot about whether the person on the other end can actually read what I build.</p>
             <p>Just finished my BSc at Leicester with a First. Now looking for a <b>new-grad role where I actually get to build</b>. If that sounds like your team, just email me.</p>
           </div>
         </div>
@@ -426,17 +424,15 @@
     const row = (l, r, il, ir) => `<div class="row"><b>${l}</b><span>${r}</span></div>${il ? `<div class="row" style="margin-top:0"><i>${il}</i><i>${ir || ''}</i></div>` : ''}`;
     return `<div class="view wrap">
       <div class="resume-head">
-        <div><p class="eyebrow">Resume</p><h1>David Nkpa</h1><p class="sub">Computer Science graduate · London</p><p class="upd">Last updated: Oct 2026</p></div>
+        <div><p class="eyebrow">Resume</p><h1>David Nkpa</h1><p class="sub">Computer Science graduate · London</p><p class="upd">Last updated: Dec 2026</p></div>
         <div class="links"><a class="btn-dark" href="${CV_PDF}" download>Download PDF</a><a class="btn-light" href="${CV_PDF}" target="_blank" rel="noopener">Open in new tab ↗</a></div>
       </div>
       <div class="paper-wrap"><div class="paper">
         <h2>David Nkpa</h2>
         <p class="contact">+44 7442 831978 | <a href="mailto:${EMAIL}">${EMAIL}</a> | <a href="https://daveck11.github.io" target="_blank" rel="noopener">daveck11.github.io</a> | <a href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a> | <a href="${GITHUB}" target="_blank" rel="noopener">GitHub</a> | London, UK</p>
         <h3>Profile</h3>
-        <p>Computer Science graduate (First-Class Honours, University of Leicester, 2026) who builds where AI, finance and data meet. Won 1st place at the UKFinnovator London Hackathon 2026 with a market-regime agent, built a cost model and executive deck with Rolls-Royce, and shipped analytics features at a London fintech. I care most about outputs people can check before they rely on them.</p>
+        <p>Computer Science graduate (First-Class Honours, University of Leicester, 2026) who builds where AI, finance and data meet. Won 1st place at the UKFinnovator London Hackathon 2026 with a market-regime agent and shipped analytics features at a London fintech. I care most about outputs people can check before they rely on them.</p>
         <h3>Work Experience</h3>
-        ${row('Finance Analyst', 'Apr 2026 – Jun 2026', 'Rolls-Royce', 'London, UK')}
-        ${li(['Consolidated a 12-month cost dataset (6 months of actuals and 6 of forecasts) into clean analysis for management review.', 'Built an Excel model calculating monthly % variances, cumulative spend movement, run-rate trends and forecast accuracy across departmental cost lines.', 'Turned the analysis into a 5-slide executive deck, with charts and plain-language commentary supporting 3 recommended actions.'])}
         ${row('Software Engineering Intern', 'Sep 2025 – Oct 2025', 'Boom Technologies (Fintech)', 'London, UK')}
         ${li(['Built 10+ admin analytics features in a React back-office system, giving the team clearer operational data and faster decisions.', 'Wrote an approved CEO-ready strategy report on LLM options and sustainable data-centre architectures, covering model trade-offs, data governance and deployment constraints for non-technical leadership.', 'Documented proposed AI solutions and worked across teams to clarify requirements and ship features to deadline.'])}
         ${row('Research Intern', 'Jun 2025 – Jul 2025', '181st Street Communications', 'London, UK (remote)')}
